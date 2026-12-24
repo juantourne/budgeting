@@ -82,8 +82,6 @@ Por último, a **infrastructure** que trata diretamente da persistência utiliza
 
 ## Fluxo Principal da API
 
-## Fluxo principal da API
-
 A aplicação segue uma arquitetura em camadas, separando as responsabilidades de entrada, processamento das regras de negócio e persistência dos dados.
 
 1. **Recebimento da requisição:** a API recebe a solicitação do cliente por meio dos endpoints REST ou de uma interação com o assistente de IA.
@@ -149,9 +147,7 @@ Outra possibilidade é de cadastrar áudios nessa pasta e registrá-las como "re
 1. Clone este repositório.
 2. Configure as variáveis de ambiente necessárias.
 3. Inicialize os serviços com Docker Compose.
-4. Execute o docker com docker compose up -d. 
-5. Execute a aplicação Spring Boot.
-
+4. Execute a aplicação Spring Boot.
 
 ## Aprendizados
 
